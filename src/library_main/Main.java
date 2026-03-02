@@ -17,7 +17,8 @@ public class Main {
 	        			+ "5. Search Book\n"
 	        			+ "6. Member Report\n"
 	        			+ "7. Book Report\n"
-	        			+ "8. Top Borrowers\n");
+	        			+ "8. Top Borrowers\n"
+	        			+ "9. Exit\n");
 	            int choice = Integer.parseInt(reader.nextLine());
 	            switch(choice) {
 	                case 1:
@@ -44,6 +45,9 @@ public class Main {
 	                case 8:
 	                    libraryService.topBorrowers();
 	                    break;
+	                case 9:
+	                	System.exit(0);
+	                	break;
 	                default:
 	                	System.out.println("Invalid choice");
 	            }
